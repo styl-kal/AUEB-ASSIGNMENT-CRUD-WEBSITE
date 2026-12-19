@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoirt" content="width=device-width, initial-scale=1.0">
+    <title> Διαχείρηση Χρηστών </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section>
+
+        <h2>Αναζήτηση Χρηστών</h2>
+
+        <label for="search">Αναζήτηση:</label>
+        <input type="text" id="search" placeholder="Όνομα, επώνυμο ή email">
+
+        <label for="roleFilter">Ρόλος:</label>
+
+        <select id="roleFilter">
+            <option value="All">Όλοι</option>
+            <option value="Admin">Admin</option>
+            <option value="User">User</option>
+        </select>
+
+    </section>
+
+
+
+    <div>
+        <form id="userSubmit">
+
+            <button type="button" id="closeForm">Χ</button>
+
+            <label for="name">Όνομα: </label>
+            <input required type="text" id="name" placeholder="Ζώης">
+            <span id="nameError"></span>
+            <br>
+
+            <label for="surname">Επώνυμο: </label>
+            <input required type="text" id="surname" placeholder="Λιάσκας">
+            <span id="surnameError"></span>
+            <br>
+
+            <label for="email">Email: </label>
+            <input required type="email" id="email" placeholder="zliask@gmail.com">
+            <span id="emailError"></span>
+            <br>
+
+            <label for="role">Ρόλος: </label>
+            <select id="role">
+                <option value="Admin">Admin</option>
+                <option value="User">User</option>
+            </select>
+            <br>
+
+            <label for="regDate">Ημερομηνία Εγγραφής: </label>
+            <input required type="date" id="regDate">
+            <br>
+            <label for="password">Password: </label>
+            <input type="password" id="password" required>
+            <div id="passwordRules">
+                <p id="lengthRule">✘ Τουλάχιστον 8 χαρακτήρες</p>
+                <p id="numberRule">✘ Τουλάχιστον έναν αριθμό</p>
+                <p id="letterRule">✘ Τουλάχιστον ένα γράμμα</p>
+                <p id="symbolRule">✘ Τουλάχιστον ένα σύμβολο (!@#$%^&*)</p>
+            </div>
+            <hr>
+
+            <label for="conPassword">Confirm Password: </label>
+            <input type="password" id="conPassword" required minlength="8">
+            <div>
+                <p id="passwordError">Ο κωδικος ειναι διαφορετικος</p>
+            </div>
+
+            <br>
+
+
+            <button type="submit" id="submitBtn">Προσθήκη Χρήστη</button>
+        </form>
+    </div>
+    <button id="revealForm">+ Προσθήκη Χρήστη</button>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+body{
+    font-family: Verdana;
+
+}
+
+#userSubmit{
+    position: fixed;
+    display: none;
+    background-color: hsl(149, 19%, 52%);
+
+    box-shadow: hsl(213, 30%, 29%);
+
+    /*z index in order for it to appear on top */
+    z-index: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+#closeForm {
+    /* absolute because we want it to always be on top right relative to the form */
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: hsl(213, 40%, 30%);
+    border-radius: 100px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+#passwordError {
+    display: none;
+}
