@@ -1,3 +1,120 @@
+<<<<<<< HEAD
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Διαχείριση Χρηστών</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <h1>Διαχείριση Χρηστών</h1>
+    <button type="button" id="revealForm">+ Προσθήκη Χρήστη</button>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="filtersTitle">
+      <h2 id="filtersTitle">Αναζήτηση και φίλτρα</h2>
+      <div class="filters">
+        <div class="field">
+          <label for="search">Αναζήτηση χρήστη</label>
+          <input type="search" id="search" placeholder="Όνομα, επώνυμο ή email">
+        </div>
+        <div class="field">
+          <label for="roleFilter">Ρόλος</label>
+          <select id="roleFilter">
+            <option value="All">Όλοι</option>
+            <option value="Admin">Admin</option>
+            <option value="User">User</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="usersTitle">
+      <h2 id="usersTitle">Λίστα χρηστών</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" aria-sort="none"><button class="sort-btn" type="button" data-sort="name">Όνομα <span class="sort-icon">⇅</span></button></th>
+              <th scope="col">Επώνυμο</th>
+              <th scope="col" aria-sort="none"><button class="sort-btn" type="button" data-sort="email">Email <span class="sort-icon">⇅</span></button></th>
+              <th scope="col">Ρόλος</th>
+              <th scope="col" aria-sort="none"><button class="sort-btn" type="button" data-sort="registrationDate">Ημερομηνία εγγραφής <span class="sort-icon">⇅</span></button></th>
+              <th scope="col">Ενέργειες</th>
+            </tr>
+          </thead>
+          <tbody id="usersBody"></tbody>
+        </table>
+      </div>
+      <p id="noResults" hidden>Δεν βρέθηκαν χρήστες.</p>
+    </section>
+  </main>
+
+  <dialog id="formDialog" aria-labelledby="formTitle">
+    <form id="userSubmit" novalidate>
+      <button type="button" id="closeForm" aria-label="Κλείσιμο">×</button>
+      <h2 id="formTitle">Προσθήκη χρήστη</h2>
+
+      <div class="field">
+        <label for="name">Όνομα</label>
+        <input required type="text" id="name" pattern="[Α-Ω]+([ -][Α-Ω]+)*" autocomplete="given-name" placeholder="ΓΕΩΡΓΙΟΣ">
+        <span class="msg" id="nameError" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="surname">Επώνυμο</label>
+        <input required type="text" id="surname" pattern="[Α-Ω]+([ -][Α-Ω]+)*" autocomplete="family-name" placeholder="ΠΑΠΑΔΟΠΟΥΛΟΣ">
+        <span class="msg" id="surnameError" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input required type="email" id="email" autocomplete="email" placeholder="example@email.com">
+        <span class="msg" id="emailError" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="role">Ρόλος</label>
+        <select required id="role">
+          <option value="Admin">Admin</option>
+          <option value="User">User</option>
+        </select>
+        <span class="msg" id="roleError" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="regDate">Ημερομηνία εγγραφής</label>
+        <input required type="date" id="regDate">
+        <span class="msg" id="dateError" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input required type="password" id="password" minlength="8" pattern="(?=.*[A-Za-zΑ-Ωα-ωΆ-Ώά-ώ])(?=.*[0-9])(?=.*[!@#$%^&amp;*]).{8,}" autocomplete="new-password">
+        <span class="msg" id="passwordError" aria-live="polite"></span>
+        <ul id="passwordRules">
+          <li id="lengthRule">✘ Τουλάχιστον 8 χαρακτήρες</li>
+          <li id="numberRule">✘ Τουλάχιστον έναν αριθμό</li>
+          <li id="letterRule">✘ Τουλάχιστον ένα γράμμα</li>
+          <li id="symbolRule">✘ Τουλάχιστον ένα σύμβολο (!@#$%^&amp;*)</li>
+        </ul>
+        <p class="hint" id="passwordHint" hidden>Άφησε τα πεδία κενά αν θέλεις να διατηρήσεις τον υπάρχοντα κωδικό.</p>
+      </div>
+      <div class="field">
+        <label for="conPassword">Επιβεβαίωση password</label>
+        <input required type="password" id="conPassword" autocomplete="new-password">
+        <span class="msg" id="passwordErrorMatch" aria-live="polite"></span>
+      </div>
+      <div class="form-actions">
+        <button type="button" class="secondary" id="cancelForm">Ακύρωση</button>
+        <button type="submit" id="submitBtn">Προσθήκη Χρήστη</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="app-footer"><p>Εργασία Διαχείρισης Χρηστών</p></footer>
+</body>
+</html>
+=======
 <!DOCTYPE html>
 <html lang="en">
 
@@ -87,3 +204,4 @@
 </body>
 
 </html>
+>>>>>>> 4799c28699b0584e1a6d699b26bf1cf399ae7405
