@@ -8,7 +8,6 @@ class User {
     this.email = email;
     this.role = role;
     this.registrationDate = registrationDate;
-    // Μόνο για την εκπαιδευτική εργασία: σε πραγματική εφαρμογή δεν αποθηκεύουμε password εδώ.
     this.password = password;
   }
 }

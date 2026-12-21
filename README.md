@@ -1,7 +1,7 @@
 # AUEB ASSIGNMENT CRUD WEBSITE PHASE 1
 
 ### Team members:
-- Στυλιανός Καλαμάρας, 3203246
+- Στυλιανός Καλαμάρας, 3230246
 - Αθανάσιος Παπαδημητρίου, 3220237
 
 ### How to run the website:
